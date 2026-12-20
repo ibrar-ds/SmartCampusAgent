@@ -1,0 +1,34 @@
+{
+  "blocked": [
+    {
+      "from": "E Floor",
+      "to": "F Floor",
+      "reason": "F Floor Under Construction — Access Prohibited"
+    },
+    {
+      "from": "F Floor",
+      "to": "E Floor",
+      "reason": "F Floor Under Construction — Access Prohibited"
+    },
+    {
+      "from": "F Floor",
+      "to": "F Classes (F1-F10)",
+      "reason": "F Floor Under Construction — Access Prohibited"
+    },
+    {
+      "from": "F Classes (F1-F10)",
+      "to": "F Floor",
+      "reason": "F Floor Under Construction — Access Prohibited"
+    },
+    {
+      "from": "F Floor",
+      "to": "F Lab",
+      "reason": "F Floor Under Construction — Access Prohibited"
+    },
+    {
+      "from": "F Lab",
+      "to": "F Floor",
+      "reason": "F Floor Under Construction — Access Prohibited"
+    }
+  ]
+}
